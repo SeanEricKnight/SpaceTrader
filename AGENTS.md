@@ -1,5 +1,7 @@
 # AGENTS.md — Space Trader
 
+> **Keep token use to a minimum.** Read only what the task needs (search before opening big files), keep outputs short, no recaps or narration. Never trade away correctness, safety or required checks to save tokens.
+
 Public repo, GPL-2.0. Unofficial browser adaptation of Pieter Spronck's Palm OS Space Trader; the long-term goal is an iPhone game. `main` deploys `docs/` to GitHub Pages: https://seanericknight.github.io/SpaceTrader/. Shared by Claude, ChatGPT/Codex and other assistants Sean authorizes. Name: "Space Trader" / `SeanEricKnight/SpaceTrader` (no other name).
 
 ## Start
