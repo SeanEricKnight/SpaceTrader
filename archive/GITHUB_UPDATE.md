@@ -1,3 +1,5 @@
+> **Historical** (archived 2026-12-01). Current state: [../STATE.md](../STATE.md); rules: [../AGENTS.md](../AGENTS.md).
+
 # Add this after the initial GitHub upload
 
 This package is the browser refinement that follows the initial repository upload. It supersedes earlier browser game files. It is not a replacement for the existing iPhone source tree.

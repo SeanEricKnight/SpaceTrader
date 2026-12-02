@@ -1,3 +1,5 @@
+> **Historical** (archived 2026-12-01). Current state: [../STATE.md](../STATE.md); rules: [../AGENTS.md](../AGENTS.md).
+
 # Next session prompt (Space Trader)
 
 The prompt below is current. The "State as of" sections further down are dated history, newest last. Live status is in shared-mind `CURRENT.md` and `HANDOFF.md`.

@@ -32,7 +32,7 @@ Open **[SpaceTrader-browser.html](SpaceTrader-browser.html)** in any modern brow
 
 You start with a Gnat, a simple laser, and cash determined by difficulty. Trade, explore, and take contracts. Your long-term goal is **500,000 credits with no debt**, enough to buy a moon. The goal and progress now stay visible at the top of the game.
 
-For GitHub Pages, [docs/index.html](docs/index.html) is the entry page and [docs/SpaceTrader-browser.html](docs/SpaceTrader-browser.html) is the game. See [GITHUB_UPDATE.md](GITHUB_UPDATE.md) for upload and publishing instructions.
+For GitHub Pages, [docs/index.html](docs/index.html) is the entry page and [docs/SpaceTrader-browser.html](docs/SpaceTrader-browser.html) is the game. See [archive/GITHUB_UPDATE.md](archive/GITHUB_UPDATE.md) for upload and publishing instructions.
 
 ## Latest map refinement
 
