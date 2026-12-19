@@ -19,7 +19,7 @@ Public repo, GPL-2.0. Unofficial browser adaptation of Pieter Spronck's Palm OS 
 3. Update GAMEPLAY.md, CHANGELOG.md, and the README/BACKLOG version lines; bump `package.json` and the in-game `GAME_VERSION`.
 4. `npm run simulate`, then `npm test` (`scripts/run-checks.cjs`). Canvas-dependent checks need Chrome/Playwright; say which checks you skipped.
 5. Regenerate `SHA256SUMS.txt` (same file list, `sha256sum`). Repeat steps 4–5 after every rebase.
-6. Update STATE.md, commit with attribution (`[Claude]`, `[ChatGPT]`, `[Sean]`), push to `main`. Tell Sean to pull and reload.
+6. Update STATE.md, commit signed as yourself (`[Claude]`, `[ChatGPT]`, `[Gemini]`, `[Sean]`; dated `YYYY-MM-DD [Name]` in STATE/CHANGELOG lines), push to `main`. Tell Sean to pull and reload.
 
 ## Boundaries
 - Public repo: no personal details and nothing from Sean's private repos beyond file pointers.
