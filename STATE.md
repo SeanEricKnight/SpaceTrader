@@ -1,6 +1,6 @@
 # Space Trader — state
 
-Updated 2026-12-01 [Claude]. Replace, don't append. Check `git log --oneline -10` too.
+Updated 2026-12-29 [Claude]. Replace, don't append. Check `git log --oneline -10` too.
 
 **Version on `main`:** 0.26.12 (2026-11-23, rival race removed). Live: https://seanericknight.github.io/SpaceTrader/
 **Who has what:** nobody.
@@ -22,4 +22,4 @@ Updated 2026-12-01 [Claude]. Replace, don't append. Check `git log --oneline -10
 Landing-port news events; recurring named characters; Atlas arrival-card version; hangar of multiple ships; HTML split into source files + build script.
 
 ## Branches and PRs
-Stale branches and PRs #1–#3 (superseded by `main`) are queued for cleanup; see the private shared-mind GitHub audit.
+None open; `main` is the only branch.
