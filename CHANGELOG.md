@@ -10,7 +10,11 @@ Added two large freighters with original artwork, route-based bulk quotes, deliv
 
 Added fitted-equipment previews, a second-ship ownership milestone, port hangars and four optional two-ending planetside commissions. Existing saves begin with their current hull. Previously traded ships were sold and are not added to the hangar.
 
-This is an additive refinement after the initial GitHub upload. It documents the current browser game, not a new native iPhone release. Current package version: `0.26.12`.
+This is an additive refinement after the initial GitHub upload. It documents the current browser game, not a new native iPhone release. Current package version: `0.26.13`.
+
+## 0.26.13 · 2026-12-31 [Claude]
+- **Fix: Chart view on phones.** After docking, the Solar chart could cover the Trip panel, so Open market could not be tapped. On short phones (375x667) the Star chart pushed the Trip panel behind the bottom menu. The stats bar is back to one row in Chart view, both charts shrink to fit, and the First haul and Docked buttons share a row. No gameplay change.
+- Tests: two checks updated for current wording (the orbit-ring note and the Travel style heading).
 
 ## 0.26.12
 - **Rival race removed.** Sean decided against persistent rivals (Project direction, design constraints). The "Race a rival AI" option, the rival strip under the goal bar, the Gold Seal Deed prize and the 300-point race bonus are gone. The leaderboard stays and scores days and difficulty only. Old saves with a rival load without it. Check: `check-leaderboard.cjs` replaces `check-rival.cjs`.

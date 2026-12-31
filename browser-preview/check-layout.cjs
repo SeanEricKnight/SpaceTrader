@@ -34,7 +34,7 @@ if(!exe){console.log('SKIP: no Chrome found (set CHROME_PATH)');process.exit(0)}
   await page.locator('#info-dialog .distance-list button').first().click();
   assert.equal(await page.locator('#info-dialog').evaluate(el=>el.open),false,'choosing a port returns to the chart');
   await page.getByRole('button',{name:'Trip options',exact:true}).click();
-  assert.match(await page.locator('#info-dialog').innerText(),/Travel style/);
+  assert.match(await page.locator('#info-dialog').innerText(),/Travel style/i);
   await page.keyboard.press('Escape');
   await page.getByRole('button',{name:'Star chart',exact:true}).click();
   assertFit(await checkFit(),'Star chart');

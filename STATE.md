@@ -2,7 +2,7 @@
 
 Updated 2026-12-29 [Claude]. Replace, don't append. Check `git log --oneline -10` too.
 
-**Version on `main`:** 0.26.12 (2026-11-23, rival race removed). Live: https://seanericknight.github.io/SpaceTrader/
+**Version on `main`:** 0.26.13 (2026-12-31 [Claude], phone Chart view fixes). Live: https://seanericknight.github.io/SpaceTrader/
 **Who has what:** nobody.
 
 ## Open verification items (not proven; detail in BACKLOG.md)
@@ -11,7 +11,7 @@ Updated 2026-12-29 [Claude]. Replace, don't append. Check `git log --oneline -10
 3. Physical iOS Safari and VoiceOver checks; only Chrome and Node checks exist.
 4. Forced-encounter and rapid-click checks in Chrome.
 5. Hand-test footer difficulty cancel (reworked 0.25.2).
-6. Responsive no-scroll geometry checks after 0.26.11 (pending since 2026-11-21).
+6. Chart view on a physical phone. The no-scroll geometry checks pass in desktop Chromium at phone sizes as of 0.26.13 (2026-12-31).
 
 ## Questions for Sean
 - Excitement trips past 10 jumps: which events feel good or bad?
